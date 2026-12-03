@@ -1,4 +1,21 @@
-# 📊 Campaign Management Repository
+# Campaign Management & Ad Hoc Analysis
+
+A project library for organizing marketing and data analysis work by campaign or business question.
+
+## At a glance
+
+```mermaid
+flowchart LR
+  N0["Business question"] -->   N1["Data and scripts"] -->   N2["Report"]
+```
+
+A worked example is [Silver Price Monitoring](adhoc/Silver_Price_Monitoring/README.md). Start with the [sample PDF report](adhoc/Silver_Price_Monitoring/report/Bao_Cao_Gia_Vang_Bac_20250710.pdf), then open its [code](adhoc/Silver_Price_Monitoring/code/) and [data folder](adhoc/Silver_Price_Monitoring/data/). The report is a dated example, not a live price feed.
+
+## Get started
+
+Open the relevant project folder first. Use that folder’s README and dependencies before running any scripts.
+
+---
 
 This repository is designed to organize and manage marketing or data campaigns.
 
